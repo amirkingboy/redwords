@@ -27,7 +27,7 @@ public final class Highlighter {
         boolean[] red = Matcher.mark(text, WordList.PATTERNS);
         boolean found = false;
         for (boolean b : red) found |= b;
-        if (!found) return message;
+        net.minecraft.client.MinecraftClient.getInstance().getSoundManager().play(net.minecraft.client.sound.PositionedSoundInstance.master(net.minecraft.sound.SoundEvents.ENTITY_EXPERIENCE_ORB_PICKUP, 1.0F));
 
         MutableText out = Text.empty();
         int start = 0;
