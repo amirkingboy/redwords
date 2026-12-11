@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "redwords",
+  "version": "1.0.0",
+  "name": "Red Words",
+  "description": "Colors chosen words red in chat",
+  "environment": "client",
+  "entrypoints": { "client": ["ir.redwords.RedWords"] },
+  "mixins": ["redwords.mixins.json"],
+  "depends": { "minecraft": "1.20.1", "fabricloader": ">=0.15.0", "fabric-api": "*", "java": ">=17" }
+}
