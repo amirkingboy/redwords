@@ -34,7 +34,7 @@ public final class Highlighter {
         for (int i = 1; i <= text.length(); i++) {
             if (i == text.length() || red[i] != red[start] || !styles.get(i).equals(styles.get(start))) {
                 Style s = styles.get(start);
-                if (red[start]) s = s.withColor(Formatting.RED);
+                if (red[start]) s = s.withColor(Formatting.RED).withUnderline(true);
                 out.append(Text.literal(text.substring(start, i)).setStyle(s));
                 start = i;
             }
